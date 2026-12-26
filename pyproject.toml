@@ -1,0 +1,14 @@
+[project]
+name = "datagalactica-mcp"
+version = "3.3.0"
+description = "Organisation and person IDs for KYB, CRM enrichment and diligence."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.urls]
+Homepage = "https://datagalactica.com/mcp-server"
+MCP = "https://api.datagalactica.com/mcp"
+
+[project.scripts]
+datagalactica-mcp = "datagalactica_mcp:main"

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.datagalactica/mcp",
+  "title": "Data Galactica",
+  "description": "Organisation and person IDs for KYB, CRM enrichment and diligence.",
+  "version": "3.3.0",
+  "websiteUrl": "https://datagalactica.com/mcp-server",
+  "repository": {
+    "url": "https://github.com/rchtjn-ec/datagalactica-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.datagalactica.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://datagalactica.com/logo-512.png",
+      "mimeType": "image/png"
+    }
+  ]
+}

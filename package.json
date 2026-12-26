@@ -1,0 +1,16 @@
+{
+  "name": "@rchtjn-ec/datagalactica-mcp",
+  "version": "3.3.0",
+  "description": "Organisation and person IDs for KYB, CRM enrichment and diligence.",
+  "type": "module",
+  "bin": {
+    "datagalactica-mcp": "./bin.js"
+  },
+  "files": ["bin.js", "README.md", "server.json", ".mcp.json"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rchtjn-ec/datagalactica-mcp.git"
+  },
+  "homepage": "https://datagalactica.com/mcp-server"
+}

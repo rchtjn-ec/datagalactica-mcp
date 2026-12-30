@@ -30,7 +30,7 @@ claude mcp add --transport http datagalactica https://api.datagalactica.com/mcp
 
 ## What it does
 
-MCP for 2.8 crore+ organisations and 9.8 crore+ people with permanent Galactica IDs. KYB, search and enrichment. v3.3.0.
+MCP for 2,36,18,689 organisations and 8,64,03,175 people with permanent Galactica IDs. Meta built 22 December 2026. KYB, search and enrichment. 37 tools, v3.3.0.
 
 This repository is a listing and starter wrapper. The server itself runs at the URL above.
 
